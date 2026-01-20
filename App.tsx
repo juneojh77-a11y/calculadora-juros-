@@ -83,10 +83,10 @@ const App: React.FC = () => {
       {/* Status Bar / Header Area */}
       <header className="px-6 pt-8 pb-6 flex flex-col items-center gap-2">
         <div className="w-12 h-12 bg-gradient-to-tr from-indigo-600 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg shadow-indigo-500/20 mb-2">
-          <span className="text-2xl font-black text-white">H</span>
+          <span className="text-2xl font-black text-white">F</span>
         </div>
         <h1 className="text-2xl font-extrabold tracking-tight">
-          <span className="gradient-text">Hermes Finanças</span>
+          <span className="gradient-text">Minhas Finanças</span>
         </h1>
         <div className="px-3 py-1 bg-white/5 rounded-full border border-white/10">
           <span className="text-[10px] uppercase font-bold text-indigo-400 tracking-widest">Premium Calc</span>
@@ -254,7 +254,7 @@ const App: React.FC = () => {
       </main>
 
       <footer className="mt-12 text-center text-slate-600">
-        <p className="text-[10px] uppercase font-bold tracking-widest">© 2024 Hermes Finanças</p>
+        <p className="text-[10px] uppercase font-bold tracking-widest">© 2024 Finanças Inteligentes</p>
         <p className="text-[9px] mt-1 opacity-50 italic">Construindo liberdade um aporte por vez.</p>
       </footer>
     </div>
